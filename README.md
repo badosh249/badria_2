@@ -48,13 +48,13 @@ I enjoy learning new technologies and turning ideas into real digital experience
 
 <div align="center">
 <p>Have a great day!</p>
-<img img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif"  alt="Smiley" align="center">
+<img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif" alt="Smiley" align="center">
 </div>
 
 <div align="center">
-<img  alt="hit counter" align="center">
+<img src="https://profile-counter.glitch.me/badriaissa/count.svg" alt="hit counter" align="center">
 </div>
 
 <div align="center">
-<img alt="Best viewed with Microsoft Internet Explorer" align="center" width="128">
+<img src="https://github.com/fnky/fnky/raw/fnky/img/ie.jpg" alt="Best viewed with Microsoft Internet Explorer" align="center" width="128">
 </div>
