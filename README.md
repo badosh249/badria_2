@@ -1,29 +1,42 @@
-## Hi, I'm Badria Issa 👩‍💻
-A Flutter Developer & Web Developer | Learning C++ & Python
+<div align="center">
+<img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="Fan" align="center">
+</div>
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=badriaissa.badriaissa)
+<div align="center">
+<img src="https://github.com/fnky/fnky/raw/fnky/img/welcome-fire.gif" alt="Welcome" align="center">
+</div>
 
-```python
-class BadriaIssa:
+<div align="center">
+to my personal GitHub profile!
+</div>
 
-    def __init__(self):
-        self.username = 'badriaissa'
-        self.name = 'Badria Issa'
-        self.position = 'Flutter & Web Developer'
-        self.skills = {
-            'backend': ['Python', 'C++', 'NodeJS', 'PHP'],
-            'frontend': ['HTML', 'CSS', 'JavaScript', 'Flutter'],
-            'database': ['MySQL', 'SQLite3', 'PostgreSQL'],
-            'tools': ['Git', 'GitHub', 'VS Code'],
-            'misc': ['Responsive Design', 'APIs', 'Problem Solving']
-        }
-        self.interests = ['Mobile Apps', 'Web Development', 'Learning New Languages']
+<h3 align="center">
+<a href="https://cbp.io">Visit my personal homepage
+<img src="https://github.com/fnky/fnky/raw/fnky/img/website.gif" alt="Visit homepage" align="center">
+</a>
+</h3>
 
-    def __str__(self):
-        return f'{self.name} | {self.position}'
+<hr>
 
+<div align="center">
+<p>Write something nice in my guest book:</p>
+<a href="https://github.com/fnky/fnky/issues"><img src="https://github.com/fnky/fnky/raw/fnky/img/guestbook.gif" alt="Guest book" align="center"></a>
+</div>
 
-if __name__ == '__main__':
-    me = BadriaIssa()
-    print(me)
+<hr>
 
+<div align="center">
+<p>Have a good day!</p>
+<div>
+<img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif" alt="Smiley" align="center">
+</div>
+</div>
+
+<div align="center">
+<p></p>
+<img src="https://profile-counter.glitch.me/fnky/count.svg" alt="hit counter" align="center">
+</div>
+
+<div align="center">
+<img src="https://github.com/fnky/fnky/raw/fnky/img/ie.jpg" alt="Best viewed with Microsoft Internet Explorer" align="center" width="128">
+</div>
