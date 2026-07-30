@@ -48,7 +48,7 @@ I enjoy learning new technologies and turning ideas into real digital experience
 
 <div align="center">
 <p>Have a great day!</p>
-<img  alt="Smiley" align="center">
+<img img src="https://github.com/fnky/fnky/raw/fnky/img/smile.gif"  alt="Smiley" align="center">
 </div>
 
 <div align="center">
